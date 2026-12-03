@@ -11,8 +11,8 @@
   "cash": 0.0,
   "track_since": "2026-07-01",
   "track_base": 11015.11,
-  "last_updated": "2026-12-02 17:22 UTC",
-  "last_price_date": "2026-12-02",
+  "last_updated": "2026-12-03 21:28 UTC",
+  "last_price_date": "2026-12-03",
   "positions": [
     {
       "ticker": "META",
@@ -22,11 +22,11 @@
       "driver": "AI capex, Reels ads & Threads monetisation",
       "shares": 2.0340256,
       "entry": 683.23,
-      "last": 645.27,
-      "prev_close": 647.97,
-      "beta": 1.2952,
-      "resid_vol": 0.3959,
-      "vol": 0.4535
+      "last": 627.51,
+      "prev_close": 646.3,
+      "beta": 1.284,
+      "resid_vol": 0.3967,
+      "vol": 0.4531
     },
     {
       "ticker": "AMZN",
@@ -36,11 +36,11 @@
       "driver": "AWS cloud & e-commerce dominance",
       "shares": 3.9271609,
       "entry": 225.44,
-      "last": 262.48,
-      "prev_close": 258.74,
-      "beta": 1.255,
-      "resid_vol": 0.3458,
-      "vol": 0.4072
+      "last": 258.78,
+      "prev_close": 262.47,
+      "beta": 1.247,
+      "resid_vol": 0.3445,
+      "vol": 0.4052
     },
     {
       "ticker": "DOCN",
@@ -50,11 +50,11 @@
       "driver": "Developer-first cloud & GPU droplets",
       "shares": 7.0,
       "entry": 29.66,
-      "last": 83.71,
-      "prev_close": 76.93,
-      "beta": 3.7428,
-      "resid_vol": 0.7313,
-      "vol": 0.9754
+      "last": 83.34,
+      "prev_close": 82.93,
+      "beta": 3.7621,
+      "resid_vol": 0.7234,
+      "vol": 0.9712
     },
     {
       "ticker": "MELI",
@@ -64,11 +64,11 @@
       "driver": "LatAm e-commerce & fintech flywheel",
       "shares": 0.4203916,
       "entry": 2126.09,
-      "last": 1538.8199,
-      "prev_close": 1551.04,
-      "beta": 1.1758,
-      "resid_vol": 0.39,
-      "vol": 0.4384
+      "last": 1496.49,
+      "prev_close": 1524.04,
+      "beta": 1.1815,
+      "resid_vol": 0.3905,
+      "vol": 0.4391
     },
     {
       "ticker": "AXON",
@@ -78,11 +78,11 @@
       "driver": "Public-safety hardware plus recurring software",
       "shares": 1.4715992,
       "entry": 503.62,
-      "last": 351.44,
-      "prev_close": 366.46,
-      "beta": 1.3896,
-      "resid_vol": 0.6735,
-      "vol": 0.7122
+      "last": 360.56,
+      "prev_close": 354.95,
+      "beta": 1.3951,
+      "resid_vol": 0.6743,
+      "vol": 0.7131
     },
     {
       "ticker": "NVDA",
@@ -92,11 +92,11 @@
       "driver": "AI accelerator demand & CUDA moat",
       "shares": 3.4384141,
       "entry": 160.79,
-      "last": 151.3938,
-      "prev_close": 156.67,
-      "beta": 2.7659,
-      "resid_vol": 0.452,
-      "vol": 0.6578
+      "last": 150.57,
+      "prev_close": 151.72,
+      "beta": 2.7572,
+      "resid_vol": 0.4513,
+      "vol": 0.6558
     },
     {
       "ticker": "MSFT",
@@ -106,11 +106,11 @@
       "driver": "Enterprise AI & Azure cloud leadership",
       "shares": 1.4118561,
       "entry": 470.65,
-      "last": 473.32,
-      "prev_close": 475.46,
-      "beta": 1.0923,
-      "resid_vol": 0.3083,
-      "vol": 0.3606
+      "last": 467.11,
+      "prev_close": 476.54,
+      "beta": 1.0905,
+      "resid_vol": 0.3066,
+      "vol": 0.3588
     },
     {
       "ticker": "CRWD",
@@ -120,11 +120,11 @@
       "driver": "Falcon platform consolidation in security",
       "shares": 3.0,
       "entry": 103.53,
-      "last": 230.37,
-      "prev_close": 232.97,
-      "beta": 1.1349,
-      "resid_vol": 0.6646,
-      "vol": 0.6899
+      "last": 271.62,
+      "prev_close": 239.25,
+      "beta": 1.116,
+      "resid_vol": 0.6715,
+      "vol": 0.6955
     },
     {
       "ticker": "GOOGL",
@@ -134,11 +134,11 @@
       "driver": "Generative AI search & YouTube ads",
       "shares": 1.2676931,
       "entry": 185.38,
-      "last": 292.755,
-      "prev_close": 299.98,
-      "beta": 1.2212,
-      "resid_vol": 0.3556,
-      "vol": 0.4124
+      "last": 291.71,
+      "prev_close": 291.63,
+      "beta": 1.2061,
+      "resid_vol": 0.3541,
+      "vol": 0.4096
     },
     {
       "ticker": "RBRK",
@@ -148,11 +148,11 @@
       "driver": "Cyber-resilience & data backup SaaS",
       "shares": 4.8036472,
       "entry": 75.72,
-      "last": 100.85,
-      "prev_close": 116.73,
-      "beta": 1.7946,
-      "resid_vol": 0.6857,
-      "vol": 0.7499
+      "last": 118.74,
+      "prev_close": 102.01,
+      "beta": 1.8255,
+      "resid_vol": 0.7046,
+      "vol": 0.7691
     },
     {
       "ticker": "AAPL",
@@ -162,11 +162,11 @@
       "driver": "Installed base & services margin expansion",
       "shares": 1.0295883,
       "entry": 256.01,
-      "last": 350.9,
-      "prev_close": 351.19,
-      "beta": 0.3853,
-      "resid_vol": 0.2478,
-      "vol": 0.2555
+      "last": 346.85,
+      "prev_close": 350.95,
+      "beta": 0.3748,
+      "resid_vol": 0.2409,
+      "vol": 0.2483
     },
     {
       "ticker": "TSLA",
@@ -176,11 +176,11 @@
       "driver": "Energy storage, FSD & robotaxi optionality",
       "shares": 1.0021248,
       "entry": 358.68,
-      "last": 421.85,
-      "prev_close": 424.46,
-      "beta": 2.2619,
-      "resid_vol": 0.3771,
-      "vol": 0.5431
+      "last": 424.76,
+      "prev_close": 424.59,
+      "beta": 2.2687,
+      "resid_vol": 0.3763,
+      "vol": 0.543
     },
     {
       "ticker": "NBIS",
@@ -190,11 +190,11 @@
       "driver": "Neocloud GPU capacity build-out in Europe",
       "shares": 1.5693565,
       "entry": 97.9,
-      "last": 103.64,
-      "prev_close": 95.33,
-      "beta": 4.6078,
-      "resid_vol": 1.0628,
-      "vol": 1.3258
+      "last": 114.85,
+      "prev_close": 102.32,
+      "beta": 4.638,
+      "resid_vol": 1.0696,
+      "vol": 1.3337
     },
     {
       "ticker": "TTMI",
@@ -204,11 +204,11 @@
       "driver": "PCBs for AI datacentre & defence programmes",
       "shares": 2.5519135,
       "entry": 60.1,
-      "last": 71.9777,
-      "prev_close": 73.07,
-      "beta": 4.015,
-      "resid_vol": 0.8942,
-      "vol": 1.1301
+      "last": 73.48,
+      "prev_close": 72.1,
+      "beta": 4.0055,
+      "resid_vol": 0.8935,
+      "vol": 1.128
     },
     {
       "ticker": "SNOW",
@@ -218,11 +218,11 @@
       "driver": "Data cloud consumption & AI workloads",
       "shares": 1.0,
       "entry": 193.74,
-      "last": 299.72,
-      "prev_close": 291.21,
-      "beta": 1.8635,
-      "resid_vol": 0.4273,
-      "vol": 0.5342
+      "last": 283.61,
+      "prev_close": 298.75,
+      "beta": 1.8629,
+      "resid_vol": 0.4334,
+      "vol": 0.5387
     }
   ],
   "benchmark": {
@@ -230,22 +230,12 @@
     "name": "S&P 500 (SPY ETF)",
     "entry": 745.76,
     "shares": 14.770316,
-    "last": 739.05,
-    "prev_close": 732.92,
-    "vol": 0.1736,
+    "last": 739.18,
+    "prev_close": 738.86,
+    "vol": 0.1733,
     "stat_days": 99
   },
   "history": [
-    {
-      "date": "2026-07-13",
-      "value": 9094.7,
-      "bench": 11065.48
-    },
-    {
-      "date": "2026-07-14",
-      "value": 9240.37,
-      "bench": 11104.77
-    },
     {
       "date": "2026-07-15",
       "value": 9245.64,
@@ -735,6 +725,16 @@
       "date": "2026-12-01",
       "value": 8313.38,
       "bench": 10916.0
+    },
+    {
+      "date": "2026-12-02",
+      "value": 8291.0,
+      "bench": 10913.2
+    },
+    {
+      "date": "2026-12-03",
+      "value": 8402.13,
+      "bench": 10917.92
     }
   ],
   "log": [
