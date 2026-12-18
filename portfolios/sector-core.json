@@ -6,8 +6,8 @@
   "price_basis": "Official regular-session OPEN price of 2026-08-03 (NYSE/NASDAQ 09:30 ET)",
   "fractional_shares": true,
   "cash": 0.000491,
-  "last_updated": "2026-12-17 02:36 UTC",
-  "last_price_date": "2026-12-16",
+  "last_updated": "2026-12-18 01:25 UTC",
+  "last_price_date": "2026-12-17",
   "positions": [
     {
       "ticker": "MSFT",
@@ -19,9 +19,9 @@
       "entry": 476.125,
       "last": 422.29,
       "prev_close": 422.28,
-      "beta": 1.1233,
-      "resid_vol": 0.3171,
-      "vol": 0.3762
+      "beta": 1.1338,
+      "resid_vol": 0.3184,
+      "vol": 0.3779
     },
     {
       "ticker": "AMZN",
@@ -31,11 +31,11 @@
       "driver": "AWS Cloud & E-commerce Dominance",
       "shares": 5.390061,
       "entry": 278.29,
-      "last": 250.29,
-      "prev_close": 250.87,
-      "beta": 1.1752,
-      "resid_vol": 0.3401,
-      "vol": 0.4005
+      "last": 259.43,
+      "prev_close": 250.29,
+      "beta": 1.1641,
+      "resid_vol": 0.3402,
+      "vol": 0.4032
     },
     {
       "ticker": "GOOGL",
@@ -47,9 +47,9 @@
       "entry": 365.445,
       "last": 266.0,
       "prev_close": 262.57,
-      "beta": 1.1145,
-      "resid_vol": 0.332,
-      "vol": 0.3878
+      "beta": 1.1474,
+      "resid_vol": 0.3306,
+      "vol": 0.3894
     },
     {
       "ticker": "JPM",
@@ -59,11 +59,11 @@
       "driver": "Market Share Expansion & Banking Scale",
       "shares": 2.826855,
       "entry": 353.75,
-      "last": 292.01,
-      "prev_close": 290.41,
-      "beta": 0.7811,
-      "resid_vol": 0.1608,
-      "vol": 0.2142
+      "last": 300.9,
+      "prev_close": 292.01,
+      "beta": 0.7709,
+      "resid_vol": 0.157,
+      "vol": 0.2132
     },
     {
       "ticker": "CAT",
@@ -75,9 +75,9 @@
       "entry": 811.58,
       "last": 544.63,
       "prev_close": 528.5,
-      "beta": 1.754,
-      "resid_vol": 0.328,
-      "vol": 0.4569
+      "beta": 1.7053,
+      "resid_vol": 0.3227,
+      "vol": 0.4462
     },
     {
       "ticker": "NEE",
@@ -87,11 +87,11 @@
       "driver": "Clean Energy Supply for AI Data Centers",
       "shares": 11.527378,
       "entry": 86.75,
-      "last": 80.09,
-      "prev_close": 79.2,
-      "beta": 0.1422,
-      "resid_vol": 0.1961,
-      "vol": 0.1968
+      "last": 81.33,
+      "prev_close": 80.09,
+      "beta": 0.1634,
+      "resid_vol": 0.1967,
+      "vol": 0.1981
     },
     {
       "ticker": "XOM",
@@ -103,9 +103,9 @@
       "entry": 153.455,
       "last": 146.9,
       "prev_close": 146.63,
-      "beta": -0.1977,
-      "resid_vol": 0.268,
-      "vol": 0.269
+      "beta": -0.1724,
+      "resid_vol": 0.2671,
+      "vol": 0.2675
     },
     {
       "ticker": "LIN",
@@ -115,11 +115,11 @@
       "driver": "Industrial Gas for Semiconductor & Hydrogen",
       "shares": 1.035042,
       "entry": 483.072,
-      "last": 487.91,
-      "prev_close": 487.88,
-      "beta": 0.2701,
-      "resid_vol": 0.1876,
-      "vol": 0.193
+      "last": 492.24,
+      "prev_close": 487.91,
+      "beta": 0.276,
+      "resid_vol": 0.1874,
+      "vol": 0.1936
     },
     {
       "ticker": "JNJ",
@@ -131,9 +131,9 @@
       "entry": 254.97,
       "last": 253.5,
       "prev_close": 255.67,
-      "beta": 0.1439,
-      "resid_vol": 0.2385,
-      "vol": 0.2387
+      "beta": 0.1417,
+      "resid_vol": 0.2397,
+      "vol": 0.2399
     },
     {
       "ticker": "PG",
@@ -143,11 +143,11 @@
       "driver": "Strong Pricing Power & Dividend Reinvestment",
       "shares": 3.42818,
       "entry": 145.85,
-      "last": 172.78,
-      "prev_close": 171.84,
-      "beta": 0.0312,
-      "resid_vol": 0.1908,
-      "vol": 0.1899
+      "last": 171.9,
+      "prev_close": 172.78,
+      "beta": -0.009,
+      "resid_vol": 0.1883,
+      "vol": 0.1874
     }
   ],
   "history": [
@@ -647,9 +647,9 @@
     "name": "S&P 500 (SPY ETF)",
     "entry": 749.44,
     "shares": 13.343296,
-    "last": 696.15,
-    "prev_close": 688.57,
-    "vol": 0.1823,
+    "last": 719.14,
+    "prev_close": 696.15,
+    "vol": 0.1883,
     "stat_days": 99
   },
   "name": "Sector Core",
