@@ -6,8 +6,8 @@
   "price_basis": "Official regular-session OPEN price of 2026-08-03 (NYSE/NASDAQ 09:30 ET)",
   "fractional_shares": true,
   "cash": 0.000491,
-  "last_updated": "2026-12-18 01:25 UTC",
-  "last_price_date": "2026-12-17",
+  "last_updated": "2026-12-19 01:11 UTC",
+  "last_price_date": "2026-12-18",
   "positions": [
     {
       "ticker": "MSFT",
@@ -17,11 +17,11 @@
       "driver": "Enterprise AI & Azure Cloud Leadership",
       "shares": 3.150433,
       "entry": 476.125,
-      "last": 422.29,
-      "prev_close": 422.28,
-      "beta": 1.1338,
-      "resid_vol": 0.3184,
-      "vol": 0.3779
+      "last": 439.2,
+      "prev_close": 422.29,
+      "beta": 0.9808,
+      "resid_vol": 0.2446,
+      "vol": 0.3049
     },
     {
       "ticker": "AMZN",
@@ -31,11 +31,11 @@
       "driver": "AWS Cloud & E-commerce Dominance",
       "shares": 5.390061,
       "entry": 278.29,
-      "last": 259.43,
-      "prev_close": 250.29,
-      "beta": 1.1641,
-      "resid_vol": 0.3402,
-      "vol": 0.4032
+      "last": 264.38,
+      "prev_close": 259.43,
+      "beta": 1.1461,
+      "resid_vol": 0.3391,
+      "vol": 0.3998
     },
     {
       "ticker": "GOOGL",
@@ -45,11 +45,11 @@
       "driver": "Generative AI Search & YouTube Ads",
       "shares": 4.104585,
       "entry": 365.445,
-      "last": 266.0,
-      "prev_close": 262.57,
-      "beta": 1.1474,
-      "resid_vol": 0.3306,
-      "vol": 0.3894
+      "last": 279.92,
+      "prev_close": 266.0,
+      "beta": 1.2183,
+      "resid_vol": 0.3284,
+      "vol": 0.3985
     },
     {
       "ticker": "JPM",
@@ -59,11 +59,11 @@
       "driver": "Market Share Expansion & Banking Scale",
       "shares": 2.826855,
       "entry": 353.75,
-      "last": 300.9,
-      "prev_close": 292.01,
-      "beta": 0.7709,
-      "resid_vol": 0.157,
-      "vol": 0.2132
+      "last": 304.23,
+      "prev_close": 300.9,
+      "beta": 0.7664,
+      "resid_vol": 0.1568,
+      "vol": 0.2119
     },
     {
       "ticker": "CAT",
@@ -73,11 +73,11 @@
       "driver": "Global Infrastructure & Manufacturing Reshoring",
       "shares": 1.232164,
       "entry": 811.58,
-      "last": 544.63,
-      "prev_close": 528.5,
-      "beta": 1.7053,
-      "resid_vol": 0.3227,
-      "vol": 0.4462
+      "last": 569.64,
+      "prev_close": 544.63,
+      "beta": 1.6771,
+      "resid_vol": 0.3226,
+      "vol": 0.449
     },
     {
       "ticker": "NEE",
@@ -87,11 +87,11 @@
       "driver": "Clean Energy Supply for AI Data Centers",
       "shares": 11.527378,
       "entry": 86.75,
-      "last": 81.33,
-      "prev_close": 80.09,
-      "beta": 0.1634,
-      "resid_vol": 0.1967,
-      "vol": 0.1981
+      "last": 82.24,
+      "prev_close": 81.33,
+      "beta": 0.1817,
+      "resid_vol": 0.1969,
+      "vol": 0.1988
     },
     {
       "ticker": "XOM",
@@ -101,11 +101,11 @@
       "driver": "Low-cost Production & Carbon Capture Tech",
       "shares": 6.516568,
       "entry": 153.455,
-      "last": 146.9,
-      "prev_close": 146.63,
-      "beta": -0.1724,
-      "resid_vol": 0.2671,
-      "vol": 0.2675
+      "last": 150.13,
+      "prev_close": 146.9,
+      "beta": -0.1104,
+      "resid_vol": 0.2705,
+      "vol": 0.2699
     },
     {
       "ticker": "LIN",
@@ -115,11 +115,11 @@
       "driver": "Industrial Gas for Semiconductor & Hydrogen",
       "shares": 1.035042,
       "entry": 483.072,
-      "last": 492.24,
-      "prev_close": 487.91,
-      "beta": 0.276,
-      "resid_vol": 0.1874,
-      "vol": 0.1936
+      "last": 494.15,
+      "prev_close": 492.24,
+      "beta": 0.2882,
+      "resid_vol": 0.1868,
+      "vol": 0.1935
     },
     {
       "ticker": "JNJ",
@@ -129,11 +129,11 @@
       "driver": "New Drug Pipelines & MedTech Robotics",
       "shares": 1.961015,
       "entry": 254.97,
-      "last": 253.5,
-      "prev_close": 255.67,
-      "beta": 0.1417,
-      "resid_vol": 0.2397,
-      "vol": 0.2399
+      "last": 252.92,
+      "prev_close": 253.5,
+      "beta": 0.1751,
+      "resid_vol": 0.2313,
+      "vol": 0.2324
     },
     {
       "ticker": "PG",
@@ -143,11 +143,11 @@
       "driver": "Strong Pricing Power & Dividend Reinvestment",
       "shares": 3.42818,
       "entry": 145.85,
-      "last": 171.9,
-      "prev_close": 172.78,
-      "beta": -0.009,
-      "resid_vol": 0.1883,
-      "vol": 0.1874
+      "last": 174.28,
+      "prev_close": 171.9,
+      "beta": 0.0214,
+      "resid_vol": 0.1874,
+      "vol": 0.1865
     }
   ],
   "history": [
@@ -630,6 +630,11 @@
       "date": "2026-12-16",
       "value": 8742.8,
       "bench": 9288.94
+    },
+    {
+      "date": "2026-12-17",
+      "value": 8994.09,
+      "bench": 9595.7
     }
   ],
   "log": [
@@ -647,9 +652,9 @@
     "name": "S&P 500 (SPY ETF)",
     "entry": 749.44,
     "shares": 13.343296,
-    "last": 719.14,
-    "prev_close": 696.15,
-    "vol": 0.1883,
+    "last": 727.39,
+    "prev_close": 719.14,
+    "vol": 0.1872,
     "stat_days": 99
   },
   "name": "Sector Core",
