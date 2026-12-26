@@ -6,8 +6,8 @@
   "price_basis": "Official regular-session OPEN price of 2026-08-03 (NYSE/NASDAQ 09:30 ET)",
   "fractional_shares": true,
   "cash": 0.000491,
-  "last_updated": "2026-12-25 02:25 UTC",
-  "last_price_date": "2026-12-24",
+  "last_updated": "2026-12-26 02:13 UTC",
+  "last_price_date": "2026-12-25",
   "positions": [
     {
       "ticker": "MSFT",
@@ -17,11 +17,11 @@
       "driver": "Enterprise AI & Azure Cloud Leadership",
       "shares": 3.150433,
       "entry": 476.125,
-      "last": 460.21,
-      "prev_close": 458.91,
-      "beta": 0.9544,
-      "resid_vol": 0.237,
-      "vol": 0.2945
+      "last": 466.63,
+      "prev_close": 460.21,
+      "beta": 0.961,
+      "resid_vol": 0.2332,
+      "vol": 0.2925
     },
     {
       "ticker": "AMZN",
@@ -32,7 +32,7 @@
       "shares": 5.390061,
       "entry": 278.29,
       "last": 274.21,
-      "prev_close": 273.24,
+      "prev_close": 274.21,
       "beta": 1.0925,
       "resid_vol": 0.2491,
       "vol": 0.3193
@@ -45,11 +45,11 @@
       "driver": "Generative AI Search & YouTube Ads",
       "shares": 4.104585,
       "entry": 365.445,
-      "last": 289.42,
-      "prev_close": 289.92,
-      "beta": 1.1573,
-      "resid_vol": 0.3065,
-      "vol": 0.3725
+      "last": 292.91,
+      "prev_close": 289.42,
+      "beta": 1.1593,
+      "resid_vol": 0.3062,
+      "vol": 0.3728
     },
     {
       "ticker": "JPM",
@@ -61,9 +61,9 @@
       "entry": 353.75,
       "last": 311.5,
       "prev_close": 308.99,
-      "beta": 0.7751,
-      "resid_vol": 0.1567,
-      "vol": 0.2115
+      "beta": 0.7746,
+      "resid_vol": 0.1572,
+      "vol": 0.2123
     },
     {
       "ticker": "CAT",
@@ -73,11 +73,11 @@
       "driver": "Global Infrastructure & Manufacturing Reshoring",
       "shares": 1.232164,
       "entry": 811.58,
-      "last": 586.4,
-      "prev_close": 574.32,
-      "beta": 1.6428,
-      "resid_vol": 0.3212,
-      "vol": 0.4408
+      "last": 588.78,
+      "prev_close": 588.78,
+      "beta": 1.6384,
+      "resid_vol": 0.3193,
+      "vol": 0.4383
     },
     {
       "ticker": "NEE",
@@ -89,9 +89,9 @@
       "entry": 86.75,
       "last": 83.95,
       "prev_close": 83.53,
-      "beta": 0.1898,
-      "resid_vol": 0.1952,
-      "vol": 0.1973
+      "beta": 0.1884,
+      "resid_vol": 0.1947,
+      "vol": 0.1968
     },
     {
       "ticker": "XOM",
@@ -101,11 +101,11 @@
       "driver": "Low-cost Production & Carbon Capture Tech",
       "shares": 6.516568,
       "entry": 153.455,
-      "last": 159.18,
-      "prev_close": 158.67,
-      "beta": -0.0701,
-      "resid_vol": 0.2748,
-      "vol": 0.2737
+      "last": 160.16,
+      "prev_close": 159.18,
+      "beta": -0.0644,
+      "resid_vol": 0.273,
+      "vol": 0.2718
     },
     {
       "ticker": "LIN",
@@ -116,8 +116,8 @@
       "shares": 1.035042,
       "entry": 483.072,
       "last": 508.25,
-      "prev_close": 504.7,
-      "beta": 0.3287,
+      "prev_close": 508.25,
+      "beta": 0.3285,
       "resid_vol": 0.1559,
       "vol": 0.1665
     },
@@ -129,11 +129,11 @@
       "driver": "New Drug Pipelines & MedTech Robotics",
       "shares": 1.961015,
       "entry": 254.97,
-      "last": 256.17,
-      "prev_close": 254.42,
-      "beta": 0.1944,
-      "resid_vol": 0.2302,
-      "vol": 0.2318
+      "last": 257.76,
+      "prev_close": 256.17,
+      "beta": 0.1971,
+      "resid_vol": 0.2303,
+      "vol": 0.232
     },
     {
       "ticker": "PG",
@@ -144,18 +144,13 @@
       "shares": 3.42818,
       "entry": 145.85,
       "last": 176.49,
-      "prev_close": 175.13,
-      "beta": -0.0059,
+      "prev_close": 176.49,
+      "beta": -0.006,
       "resid_vol": 0.1853,
       "vol": 0.1843
     }
   ],
   "history": [
-    {
-      "date": "2026-08-05",
-      "value": 10076.84,
-      "bench": 10271.54
-    },
     {
       "date": "2026-08-06",
       "value": 10073.12,
@@ -645,6 +640,11 @@
       "date": "2026-12-23",
       "value": 9331.91,
       "bench": 9799.85
+    },
+    {
+      "date": "2026-12-24",
+      "value": 9404.4,
+      "bench": 9877.11
     }
   ],
   "log": [
@@ -663,8 +663,8 @@
     "entry": 749.44,
     "shares": 13.343296,
     "last": 740.23,
-    "prev_close": 734.44,
-    "vol": 0.1844,
+    "prev_close": 740.23,
+    "vol": 0.1843,
     "stat_days": 99
   },
   "name": "Sector Core",
